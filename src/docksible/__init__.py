@@ -1,6 +1,6 @@
 __author__ = "Brian Robert Belal"
 __copyright__ = "Copyright 2025 - 2026 Brian Robert Belal"
 __license__ = "Apache License, Version 2.0"
-__version__ = "1.0.1"
+__version__ = "1.0.2-alpha.1"
 __maintainer__ = "Brian Robert Belal"
 __email__ = "brian.belal@proton.me"
